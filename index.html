@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sehar Zanib — Frontend &amp; AI SaaS UI Engineer</title>
+<meta name="description" content="Frontend UI Engineer specializing in React, TypeScript, and Tailwind CSS. Shipping clean, production-ready SaaS and AI interfaces in 24–48 hours.">
+<meta name="theme-color" content="#090D16">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    fontFamily: { sans: ['Inter','system-ui','sans-serif'], mono: ['JetBrains Mono','ui-monospace','monospace'] },
+    colors: { obsidian:'#090D16', card:'#111827', line:'#1F2937', cyan:{ DEFAULT:'#06B6D4' }, indigo:{ DEFAULT:'#6366F1' } }
+  } }
+}
+</script>
+<style>
+  body { background:#090D16; color:#E5E7EB; font-family:'Inter',system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
+  .bg-glow { position:fixed; inset:0; z-index:-1; pointer-events:none;
+    background:
+      radial-gradient(600px 400px at 15% -5%, rgba(6,182,212,.16), transparent 70%),
+      radial-gradient(700px 450px at 90% 5%, rgba(99,102,241,.16), transparent 70%); }
+  .glass { background:rgba(17,24,39,.8); border:1px solid #1F2937; backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); }
+  .lift { transition:transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
+  .lift:hover { transform:translateY(-4px); border-color:rgba(6,182,212,.45); box-shadow:0 12px 40px -12px rgba(6,182,212,.25); }
+  .grad-text { background:linear-gradient(90deg,#06B6D4,#6366F1); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .btn-primary { background:linear-gradient(90deg,#06B6D4,#6366F1); color:#fff; box-shadow:0 0 24px -4px rgba(6,182,212,.5); transition:transform .2s ease, box-shadow .2s ease; }
+  .btn-primary:hover { transform:translateY(-2px); box-shadow:0 0 32px -2px rgba(99,102,241,.6); }
+  .btn-ghost { border:1px solid #1F2937; background:rgba(17,24,39,.8); transition:transform .2s ease, border-color .2s ease; }
+  .btn-ghost:hover { transform:translateY(-2px); border-color:rgba(6,182,212,.5); }
+  .dot { box-shadow:0 0 0 0 rgba(34,197,94,.7); animation:pulse 2s infinite; }
+  @keyframes pulse { 70% { box-shadow:0 0 0 8px rgba(34,197,94,0); } 100% { box-shadow:0 0 0 0 rgba(34,197,94,0); } }
+  a:focus-visible, button:focus-visible { outline:2px solid #06B6D4; outline-offset:3px; border-radius:8px; }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .dot { animation:none; } .lift, .btn-primary, .btn-ghost { transition:none; } }
+</style>
+</head>
+<body class="min-h-screen">
+<div class="bg-glow" aria-hidden="true"></div>
+
+<!-- Navbar -->
+<header class="sticky top-0 z-50 border-b border-line bg-obsidian/70 backdrop-blur-xl">
+  <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-3.5" aria-label="Primary">
+    <a href="#top" class="flex items-center gap-2.5 font-mono text-[15px] font-medium text-white">
+      <span class="dot h-2.5 w-2.5 rounded-full bg-green-500" aria-hidden="true"></span>Sehar.dev
+    </a>
+    <div class="hidden items-center gap-8 text-sm text-gray-400 md:flex">
+      <a href="#projects" class="transition hover:text-white">Projects</a>
+      <a href="#capabilities" class="transition hover:text-white">Capabilities</a>
+      <a href="#workflow" class="transition hover:text-white">Workflow</a>
+      <a href="#contact" class="transition hover:text-white">Contact</a>
+    </div>
+    <a href="https://www.linkedin.com/in/sehar-zanib/" target="_blank" rel="noopener" class="btn-primary inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold">
+      <i data-lucide="linkedin" class="h-4 w-4"></i><span class="hidden sm:inline">Message on LinkedIn</span><span class="sm:hidden">LinkedIn</span>
+    </a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- Hero -->
+<section class="mx-auto max-w-6xl px-5 pb-20 pt-16 text-center sm:pt-24">
+  <div class="glass mx-auto inline-flex max-w-full items-center gap-2.5 rounded-full px-4 py-2 text-xs text-gray-300 sm:text-sm">
+    <span class="dot h-2 w-2 shrink-0 rounded-full bg-green-500" aria-hidden="true"></span>
+    Available for Part-Time &amp; Contract Roles (15 hrs/week • Async)
+  </div>
+  <h1 class="mx-auto mt-8 max-w-4xl text-4xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-6xl lg:text-7xl">
+    Engineering Fast, High-Converting <span class="grad-text">SaaS &amp; AI Interfaces.</span>
+  </h1>
+  <p class="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-gray-400 sm:text-lg">
+    Frontend UI Engineer specializing in React, TypeScript, and Tailwind CSS. I help early-stage SaaS startups and web agencies ship clean, production-ready dashboards and web apps in 24–48 hours.
+  </p>
+  <div class="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
+    <a href="#projects" class="btn-primary inline-flex w-full items-center justify-center gap-2 rounded-xl px-6 py-3 font-semibold sm:w-auto">Explore Live Builds <i data-lucide="arrow-down" class="h-4 w-4"></i></a>
+    <a href="https://github.com/sehar-syntax" target="_blank" rel="noopener" class="btn-ghost inline-flex w-full items-center justify-center gap-2 rounded-xl px-6 py-3 font-semibold text-white sm:w-auto"><i data-lucide="github" class="h-4 w-4"></i> GitHub Profile</a>
+  </div>
+  <ul class="mt-12 flex flex-wrap items-center justify-center gap-2.5" aria-label="Tech stack">
+    <li class="glass rounded-lg px-3.5 py-1.5 font-mono text-xs text-cyan">React 19</li>
+    <li class="glass rounded-lg px-3.5 py-1.5 font-mono text-xs text-cyan">TypeScript</li>
+    <li class="glass rounded-lg px-3.5 py-1.5 font-mono text-xs text-cyan">Tailwind CSS</li>
+    <li class="glass rounded-lg px-3.5 py-1.5 font-mono text-xs text-cyan">Next.js</li>
+    <li class="glass rounded-lg px-3.5 py-1.5 font-mono text-xs text-cyan">REST &amp; Live APIs</li>
+    <li class="glass rounded-lg px-3.5 py-1.5 font-mono text-xs text-cyan">Figma to React</li>
+  </ul>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="mx-auto max-w-6xl scroll-mt-20 px-5 py-20">
+  <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Featured Live Builds</h2>
+  <p class="mt-3 max-w-xl text-gray-400">Three working products you can open and click through right now.</p>
+  <div class="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+
+    <article class="glass lift flex flex-col rounded-2xl p-6">
+      <span class="w-fit rounded-full border border-cyan/40 bg-cyan/10 px-3 py-1 text-xs font-medium text-cyan">AI Workspace</span>
+      <h3 class="mt-5 text-xl font-semibold text-white">SynthDocs AI</h3>
+      <p class="mt-3 flex-1 text-sm leading-relaxed text-gray-400">Enterprise AI Document &amp; Prompt Engineering Workspace featuring real-time word-by-word token streaming, multi-model switching (Claude 3.5 / GPT-4o), temperature controls, syntax-highlighted code blocks, and persistent local workspaces.</p>
+      <ul class="mt-5 flex flex-wrap gap-2">
+        <li class="rounded-md border border-line px-2.5 py-1 font-mono text-[11px] text-gray-300">React</li>
+        <li class="rounded-md border border-line px-2.5 py-1 font-mono text-[11px] text-gray-300">TypeScript</li>
+        <li class="rounded-md border border-line px-2.5 py-1 font-mono text-[11px] text-gray-300">Tailwind CSS</li>
+        <li class="rounded-md border border-line px-2.5 py-1 font-mono text-[11px] text-gray-300">Streaming UI</li>
+      </ul>
+      <a href="https://sehar-syntax.github.io/synthdocs-ai/" target="_blank" rel="noopener" class="btn-primary mt-6 inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold">Live Demo ↗</a>
+    </article>
+
+    <article class="glass lift flex flex-col rounded-2xl p-6">
+      <span class="w-fit rounded-full border border-indigo/40 bg-indigo/10 px-3 py-1 text-xs font-medium text-indigo-300">Fintech &amp; Telemetry</span>
+      <h3 class="mt-5 text-xl font-semibold text-white">NexusFlow AI</h3>
+      <p class="mt-3 flex-1 text-sm leading-relaxed text-gray-400">Real-time SaaS Financial &amp; AI Operations Dashboard with live market API integration, interactive revenue &amp; usage charts, client allocation tables, and an interactive AI Cost &amp; ROI Estimator.</p>
+      <ul class="mt-5 flex flex-wrap gap-2">
+        <li class="rounded-md border border-line px-2.5 py-1 font-mono text-[11px] text-gray-300">React</li>
+        <li class="rounded-md border border-line px-2.5 py-1 font-mono text-[11px] text-gray-300">TypeScript</li>
+        <li class="rounded-md border border-line px-2.5 py-1 font-mono text-[11px] text-gray-300">Live REST API</li>
+        <li class="rounded-md border border-line px-2.5 py-1 font-mono text-[11px] text-gray-300">Data Viz</li>
+      </ul>
+      <a href="https://nexusflow-ai-red.vercel.app" target="_blank" rel="noopener" class="btn-primary mt-6 inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold">Live Demo ↗</a>
+    </article>
+
+    <article class="glass lift flex flex-col rounded-2xl p-6 md:col-span-2 lg:col-span-1">
+      <span class="w-fit rounded-full border border-cyan/40 bg-cyan/10 px-3 py-1 text-xs font-medium text-cyan">SaaS Landing &amp; ROI</span>
+      <h3 class="mt-5 text-xl font-semibold text-white">Veloce AI Agency</h3>
+      <p class="mt-3 flex-1 text-sm leading-relaxed text-gray-400">High-converting Autonomous AI Workflow Agency platform built for rapid lead capture, featuring live automation metrics, modern dark UI animations, and an interactive client ROI calculator.</p>
+      <ul class="mt-5 flex flex-wrap gap-2">
+        <li class="rounded-md border border-line px-2.5 py-1 font-mono text-[11px] text-gray-300">HTML5</li>
+        <li class="rounded-md border border-line px-2.5 py-1 font-mono text-[11px] text-gray-300">Tailwind CSS</li>
+        <li class="rounded-md border border-line px-2.5 py-1 font-mono text-[11px] text-gray-300">JavaScript</li>
+        <li class="rounded-md border border-line px-2.5 py-1 font-mono text-[11px] text-gray-300">Conversion UI</li>
+      </ul>
+      <a href="https://sehar-syntax.github.io/veloce-ai-agency/" target="_blank" rel="noopener" class="btn-primary mt-6 inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold">Live Demo ↗</a>
+    </article>
+  </div>
+</section>
+
+<!-- Capabilities / Workflow -->
+<section id="capabilities" class="mx-auto max-w-6xl scroll-mt-20 px-5 py-20">
+  <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Why Agencies &amp; Startups Work With Me</h2>
+  <div id="workflow" class="mt-12 grid scroll-mt-24 gap-6 md:grid-cols-3">
+    <div class="glass lift rounded-2xl p-6">
+      <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-cyan/10 text-cyan"><i data-lucide="globe" class="h-5 w-5"></i></div>
+      <h3 class="mt-5 text-lg font-semibold text-white">100% Async Execution</h3>
+      <p class="mt-2 text-sm leading-relaxed text-gray-400">Zero timezone friction across US, UK, Canada &amp; Australia. Clear daily updates via Slack, Linear, or Loom with zero unnecessary meetings.</p>
+    </div>
+    <div class="glass lift rounded-2xl p-6">
+      <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-indigo/10 text-indigo-300"><i data-lucide="blocks" class="h-5 w-5"></i></div>
+      <h3 class="mt-5 text-lg font-semibold text-white">Modular React &amp; TypeScript</h3>
+      <p class="mt-2 text-sm leading-relaxed text-gray-400">Clean, reusable, strictly typed components built for speed, accessibility, and zero layout shift.</p>
+    </div>
+    <div class="glass lift rounded-2xl p-6">
+      <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-cyan/10 text-cyan"><i data-lucide="zap" class="h-5 w-5"></i></div>
+      <h3 class="mt-5 text-lg font-semibold text-white">24–48 Hour Turnaround</h3>
+      <p class="mt-2 text-sm leading-relaxed text-gray-400">Rapid delivery on new SaaS landing pages, Figma-to-React screens, interactive calculators, and urgent frontend bug fixes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="mx-auto max-w-6xl scroll-mt-20 px-5 pb-24 pt-12">
+  <div class="glass relative overflow-hidden rounded-3xl px-6 py-14 text-center sm:px-12">
+    <div class="pointer-events-none absolute inset-0" style="background:radial-gradient(500px 250px at 50% 0%, rgba(6,182,212,.14), transparent 70%)" aria-hidden="true"></div>
+    <h2 class="relative mx-auto max-w-2xl text-3xl font-bold tracking-tight text-white sm:text-4xl">Have a frontend sprint or UI screen on your plate this week?</h2>
+    <p class="relative mx-auto mt-4 max-w-xl text-gray-400">Available for 15 hrs/week (3 hrs/day) part-time or rapid 24-hour paid trial tasks.</p>
+    <div class="relative mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+      <a href="https://www.linkedin.com/in/sehar-zanib/" target="_blank" rel="noopener" class="btn-primary inline-flex w-full items-center justify-center gap-2 rounded-xl px-6 py-3 font-semibold sm:w-auto"><i data-lucide="linkedin" class="h-4 w-4"></i> Connect on LinkedIn</a>
+      <a href="https://github.com/sehar-syntax" target="_blank" rel="noopener" class="btn-ghost inline-flex w-full items-center justify-center gap-2 rounded-xl px-6 py-3 font-semibold text-white sm:w-auto"><i data-lucide="github" class="h-4 w-4"></i> GitHub Profile</a>
+      <button id="copyBtn" type="button" class="btn-ghost inline-flex w-full items-center justify-center gap-2 rounded-xl px-6 py-3 font-semibold text-white sm:w-auto">
+        <i data-lucide="copy" class="h-4 w-4"></i><span id="copyLabel">Copy Portfolio Link</span>
+      </button>
+    </div>
+    <p id="copyStatus" class="relative mt-4 h-5 font-mono text-xs text-green-400" role="status" aria-live="polite"></p>
+  </div>
+</section>
+</main>
+
+<footer class="border-t border-line py-8 text-center font-mono text-xs text-gray-500">
+  © <span id="year">2026</span> Sehar Zanib · Built with React-minded care, shipped as plain HTML.
+</footer>
+
+<script>
+  lucide.createIcons();
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const PORTFOLIO_URL = 'https://sehar-syntax.github.io';
+  const btn = document.getElementById('copyBtn');
+  const label = document.getElementById('copyLabel');
+  const status = document.getElementById('copyStatus');
+
+  async function copyLink() {
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(PORTFOLIO_URL);
+      } else {
+        const t = document.createElement('textarea');
+        t.value = PORTFOLIO_URL; t.style.position = 'fixed'; t.style.opacity = '0';
+        document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove();
+      }
+      label.textContent = 'Copied!';
+      status.textContent = 'Portfolio link copied to clipboard.';
+    } catch (e) {
+      label.textContent = 'Copy failed';
+      status.textContent = 'Could not copy. Link: ' + PORTFOLIO_URL;
+    }
+    setTimeout(() => { label.textContent = 'Copy Portfolio Link'; status.textContent = ''; }, 2500);
+  }
+  btn.addEventListener('click', copyLink);
+</script>
+</body>
+</html>
